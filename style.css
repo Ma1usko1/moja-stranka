@@ -1,0 +1,94 @@
+
+
+body {
+    background-color: #eaf3ff;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+/* Hlavny nadpis */
+h1 {
+    color: darkblue;
+    text-align: center;
+    border: 2px solid blue;
+    padding: 15px;
+}
+
+/* Menu */
+nav {
+    background-color: #174a80;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    margin: 10px;
+}
+
+/* Zmena farby pri prejdeni mysou */
+nav a:hover {
+    color: yellow;
+}
+
+/* Nadpisy */
+h2 {
+    color: #174a80;
+}
+
+/* Text */
+p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Obrázky */
+img {
+    border: 3px solid white;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+/* Odkazy */
+a {
+    color: blue;
+    font-size: 18px;
+}
+
+/* Tabulka */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+
+th, td {
+    border: 2px solid blue;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: lightblue;
+}
+
+/* Ramecek */
+.ramcek {
+    border: 3px solid blue;
+    padding: 20px;
+    background-color: white;
+}
+
+/* Koniec stranky */
+.koniec {
+    text-align: center;
+    color: gray;
+}
+
+/* Plynule posuvanie po stranke */
+html {
+    scroll-behavior: smooth;
+}
